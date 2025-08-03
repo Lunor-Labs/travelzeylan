@@ -58,7 +58,7 @@ export const tours: Tour[] = [
   {
     title: "Family Adventure Complete",
     description: "The ultimate Sri Lankan family experience combining culture, wildlife, beaches, and adventure activities. Specially designed for families with children.",
-    image: "https://images.pexels.com/photos/2166650/pexels-photo-2166650.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop",
+    image: "https://images.pexels.com/photos/9222071/pexels-photo-9222071.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop",
     price: 1899,
     duration: "15 days",
     groupSize: "Max 6 people",

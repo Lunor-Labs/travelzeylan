@@ -6,11 +6,6 @@ export interface GalleryImage {
 
 export const images: GalleryImage[] = [
   {
-    url: "https://images.pexels.com/photos/1141853/pexels-photo-1141853.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop",
-    title: "Ancient Temple Complex",
-    location: "Sigiriya"
-  },
-  {
     url: "https://images.pexels.com/photos/631292/pexels-photo-631292.jpeg?auto=compress&cs=tinysrgb&w=400&h=600&fit=crop",
     title: "Wild Elephant Family",
     location: "Yala National Park"
@@ -29,11 +24,6 @@ export const images: GalleryImage[] = [
     url: "https://images.pexels.com/photos/2166553/pexels-photo-2166553.jpeg?auto=compress&cs=tinysrgb&w=400&h=600&fit=crop",
     title: "Golden Buddha Statue",
     location: "Dambulla"
-  },
-  {
-    url: "https://images.pexels.com/photos/2166650/pexels-photo-2166650.jpeg?auto=compress&cs=tinysrgb&w=400&h=600&fit=crop",
-    title: "Temple of the Tooth",
-    location: "Kandy"
   },
   {
     url: "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=400&h=600&fit=crop",
@@ -59,10 +49,5 @@ export const images: GalleryImage[] = [
     url: "https://images.pexels.com/photos/1450363/pexels-photo-1450363.jpeg?auto=compress&cs=tinysrgb&w=400&h=600&fit=crop",
     title: "Coastal Lighthouse",
     location: "Galle Fort"
-  },
-  {
-    url: "https://images.pexels.com/photos/1692299/pexels-photo-1692299.jpeg?auto=compress&cs=tinysrgb&w=400&h=600&fit=crop",
-    title: "Traditional Fishing Boats",
-    location: "Negombo"
   }
 ];
